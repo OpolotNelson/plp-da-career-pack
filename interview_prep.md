@@ -201,11 +201,10 @@ A p-value does not tell us the probability that the null hypothesis is true. It 
 
 I would investigate the decline systematically using data validation, exploratory data analysis, SQL, Python, and visualisation tools.
 
-My approach would involve the following steps:
-
 ### Step 1: Verify the data
 
 I would first confirm that the 30% decline is genuine and not caused by:
+
 - Missing transaction records.
 - Duplicate records.
 - Incorrect sales entries.
@@ -227,6 +226,7 @@ I would calculate the percentage change using:
 ### Step 3: Identify affected areas
 
 I would break down the sales data by:
+
 - Branch or location.
 - Product category.
 - Salesperson.
@@ -239,6 +239,7 @@ This would help determine whether the decline affects the entire business or spe
 ### Step 4: Investigate possible causes
 
 I would investigate factors such as:
+
 - Stock shortages.
 - Price changes.
 - Reduced customer demand.
@@ -323,6 +324,7 @@ The following projects demonstrate my practical experience with data analysis, d
 **Objective:** Analyse mobile-money transaction records and identify valid and invalid transactions.
 
 **Tools used:**
+
 - Python.
 - Pandas.
 - SQL.
@@ -330,6 +332,7 @@ The following projects demonstrate my practical experience with data analysis, d
 - Data visualisation.
 
 **Key achievements:**
+
 - Analysed 12,000 transaction records.
 - Identified 8,263 valid transactions.
 - Identified 3,737 invalid transactions.
@@ -343,6 +346,7 @@ The following projects demonstrate my practical experience with data analysis, d
 **Objective:** Explore retail sales and agent-related datasets to understand sales performance and data patterns.
 
 **Tools used:**
+
 - Python.
 - Pandas.
 - Google Colab.
@@ -350,6 +354,7 @@ The following projects demonstrate my practical experience with data analysis, d
 - Data visualisation.
 
 **Key achievements:**
+
 - Worked with 1,000 simulated retail sales records.
 - Explored sales performance across different branches and sales channels.
 - Prepared branch-level summaries.
@@ -362,6 +367,7 @@ The following projects demonstrate my practical experience with data analysis, d
 **Objective:** Explore student performance data and communicate findings through a structured analytical report.
 
 **Tools used:**
+
 - Python.
 - Pandas.
 - Matplotlib.
@@ -370,6 +376,7 @@ The following projects demonstrate my practical experience with data analysis, d
 - Looker Studio.
 
 **Key achievements:**
+
 - Conducted univariate, bivariate, and multivariate analysis.
 - Examined relationships between student performance variables.
 - Prepared a board-style analytical report.
@@ -382,6 +389,7 @@ The following projects demonstrate my practical experience with data analysis, d
 **Objective:** Analyse rainfall data and develop insights that support rainfall-based advisory decisions.
 
 **Tools used:**
+
 - Python.
 - Pandas.
 - Google Colab.
@@ -435,7 +443,146 @@ My general approach to an analytical task is:
 9. Present recommendations supported by evidence.
 10. Document the process to make the work reproducible.
 
-## Final Interview Preparation Checklist
+---
+
+# 6. Mock Interview – Questions, Responses and Interviewer Feedback
+
+**Practice interviewer:** Peninah  
+**Candidate:** Opolot Nelson  
+**Purpose:** Practice interview for a Junior Data Analyst position.
+
+
+**Penina:**
+
+Tell me about yourself and why you are interested in pursuing a career in data analytics.
+
+**Nelson:**
+
+I am a Computer Science graduate with an interest in technology and problem-solving. I became interested in data analytics because I realised that many businesses face challenges in making decisions without properly understanding their data.
+
+I want to use my skills to help organisations analyse their data, identify patterns, and make better decisions. Through my PLP training, I have gained practical experience using Python, SQL, Excel, and data visualisation tools. I have also worked on projects such as PesaPap Growth Analytics, which have strengthened my analytical skills.
+
+**Penina:**
+
+That is a good introduction. You have explained your educational background, your motivation, and the practical skills you have developed. Continue building confidence when presenting your experience, and connect your technical skills to the value you can bring to an organisation.
+
+
+## Question 2:
+
+**Penina:**
+
+Suppose you are given a dataset containing missing values. How would you handle them before conducting your analysis?
+
+**Nelson:**
+
+First, I would inspect the dataset to identify missing values using Pandas functions such as `isna().sum()` and `info()`.
+
+I would then assess the amount of missing data and understand which columns are affected. Depending on the situation, I may remove records if the missing information is not essential, use the mean or median for numerical data, or use the mode or an Unknown category for categorical data.
+
+I would also check for duplicates and validate the dataset after cleaning to ensure the data is reliable for analysis.
+
+**Penina:**
+
+Good approach. You have explained how to identify missing values and how to choose an appropriate treatment. Remember that the choice between mean and median depends on the distribution of the data and the presence of outliers. Also, avoid removing records without considering how that could affect the analysis.
+
+
+## Question 3:
+
+**Penina: Question**
+
+Suppose you have a Customers table and a Transactions table. You want to retrieve all customers, including those who have not made any transactions. Which SQL JOIN would you use, and why?
+
+**Nelson:**
+
+I would use a LEFT JOIN because it returns all records from the left table, which in this case is the Customers table, and matching records from the Transactions table.
+
+Customers without transactions would still appear in the results, but their transaction details would show NULL.
+
+**Penina:**
+
+Correct. You have identified the right JOIN and explained why it is appropriate. Always remember to specify which table is on the left side of the JOIN because that determines which records are preserved.
+
+
+## Question 4:
+
+**Penina:**
+
+Suppose you are analysing employee salaries in a company. Most employees earn between UGX 1 million and UGX 3 million, but one executive earns UGX 30 million. Would you use the mean or median to represent the typical salary, and why?
+
+**Nelson:**
+
+I would use the median because it is less affected by extreme values or outliers.
+
+In this case, most employees earn between UGX 1 million and UGX 3 million, while one executive earns UGX 30 million. That unusually high salary would significantly increase the mean, making it less representative of what most employees earn.
+
+The median gives the middle salary and would better represent the typical employee's earnings.
+
+**Penina:**
+
+Excellent. You correctly identified the outlier and explained how it affects the mean. You also connected your choice of median to the business context.
+
+
+
+## Question 5:
+
+**Penina:**
+
+A retail business reports that its sales have suddenly dropped by 30% compared to the previous month. As a Junior Data Analyst, how would you investigate this problem before recommending a solution?
+
+**Nelson:**
+
+First, I would verify the decline using SQL or Python and check the data for missing values, duplicate records, or incorrect entries.
+
+Then I would break down the sales by product, branch, and sales channel to identify where the decline is happening. I would investigate possible causes such as stock shortages, price changes, reduced customer demand, or marketing challenges.
+
+Finally, I would use tools such as Excel or Power BI to present the findings and recommend solutions based on the evidence.
+
+**Penina:**
+
+Good. You have followed a logical process, starting with data validation and moving to identifying affected areas and possible causes. Before making recommendations, ensure that your conclusions are supported by the findings.
+
+
+## Question 6:.
+
+**Penina:**
+
+Tell me about a time you worked with other people to achieve a common goal. What was your responsibility, and how did you contribute?
+
+**Nelson:**
+
+During my time at university, I served as the TESDA Chairperson. I was responsible for coordinating team members, assigning responsibilities, and ensuring that activities were properly organised.
+
+One challenge was managing members with different schedules and responsibilities. I encouraged communication, coordinated tasks, and worked with the team to ensure everyone understood their roles.
+
+Through teamwork and proper coordination, we were able to work towards our objectives successfully. This experience improved my leadership, communication, and organisational skills.
+
+**Penina:**
+
+That is a relevant example. You have demonstrated leadership, coordination, and communication. When answering this type of question, make sure you clearly explain the outcome of the activity and what you personally contributed.
+
+
+## Question 7:.
+
+**Penina:**
+
+Tell me about a challenge you encountered while working on a data analytics project. How did you handle it, and what did you learn?
+
+**Nelson:**
+
+During one of my data analytics projects, I encountered a dataset with missing values, duplicate records, and inconsistent information.
+
+I first inspected the dataset using Python and Pandas to identify the problems. I then applied appropriate data-cleaning techniques, checked the records, and validated the dataset before continuing with the analysis.
+
+I completed the analysis after addressing the data-quality issues. The experience taught me the importance of patience, problem-solving, data validation, and attention to detail when working with datasets.
+
+**Penina:**
+
+Good answer. You have explained the challenge, the steps you took, and what you learned. In a real interview, try to identify the specific project and give one concrete example of the data-quality issue you corrected.
+
+
+---
+
+# 7. Final Interview Preparation Checklist
 
 - [ ] Explain the difference between INNER JOIN and LEFT JOIN.
 - [ ] Write and explain basic SQL JOIN queries.
@@ -449,6 +596,8 @@ My general approach to an analytical task is:
 - [ ] Practise both STAR behavioural stories using genuine examples.
 - [ ] Prepare questions to ask the interviewer.
 - [ ] Practise communicating technical findings in simple business language.
+- [ ] Complete the actual 20-minute mock interview with a peer or mentor.
+- [ ] Update the mock interview reflection using the actual interview date, feedback, and personal observations.
 
 ---
 
