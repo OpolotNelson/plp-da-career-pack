@@ -77,7 +77,7 @@ Completed student performance exploratory data analysis and developed a Duka Ele
 
 My updated CV highlights my professional experience, technical skills, education and practical data analytics projects.
 
-**[View / Download My CV (PDF)](cv/Opolot_Nelson_CV.pdf)**
+**[View / Download My CV (PDF)](cv/CV - Opolot Nelson.pdf)**
 
 ## 5. Interview Preparation
 
